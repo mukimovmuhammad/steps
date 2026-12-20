@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Steps</string>
+    <string name="notif_title">Steps · подсчёт шагов</string>
+    <string name="notif_text">Шагов сегодня: %1$d</string>
+    <string name="channel_name">Счётчик шагов</string>
+    <string name="channel_desc">Постоянное уведомление о работе счётчика</string>
+</resources>
