@@ -5,20 +5,21 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
 private val LightColors = lightColorScheme(
     primary = LimeDark,
-    onPrimary = androidx.compose.ui.graphics.Color.White,
+    onPrimary = Color.White,
     primaryContainer = LimeContainer,
     onPrimaryContainer = LimeOnContainerDark,
     secondary = Color(0xFF5A6148),
-    onSecondary = androidx.compose.ui.graphics.Color.White,
+    onSecondary = Color.White,
     secondaryContainer = Color(0xFFDFE6C7),
     onSecondaryContainer = Color(0xFF171E0B),
     tertiary = Color(0xFF386666),
-    onTertiary = androidx.compose.ui.graphics.Color.White,
+    onTertiary = Color.White,
     background = BackgroundLight,
     surface = SurfaceLight,
     surfaceVariant = SurfaceVariantLight,
